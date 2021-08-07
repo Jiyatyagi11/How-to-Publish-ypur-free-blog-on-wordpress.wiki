@@ -16,6 +16,8 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 
 ![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/dd4e7a759bf82c1a7c19397b1247c91dda62c740/Screenshot%202.JPG)
 
+
+
 7. You will be redirected to your new site's dashboard
 
 
@@ -37,6 +39,11 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 
 ## Naming the site
 1.Click on **Name your Site** on My Site page.
+
+![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/441ebc82c5340ffa53361a2739a5cf795db617d6/screenshot%206.JPG)
+
+2. Enter a Title.
+3. Click on **Save Setting**
 
 
 
