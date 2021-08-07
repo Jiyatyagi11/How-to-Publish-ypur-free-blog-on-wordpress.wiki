@@ -131,7 +131,13 @@ _Hence, your blog post will be uploaded_
 
 ## Launching the site
 1. After uploading the post, on the left side, will appear a box.
-2. In the box you will get your site address, which you can also be copied.
+2. In the box you will get your site address, which can also be copied.
+
+![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/ec444f8def771c8834f2c11c53dba4cb2c1f31d0/screenshot%2024.JPG)
+3. After the post is uploaded, it will take you back to your post where your site is ready to be launched.
+4. Click on launch website, hence your site will be officially launched.
+
+
   
 
 
