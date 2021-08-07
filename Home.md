@@ -1,5 +1,25 @@
 # How to Publish your free blog on Wordpress
 This is a technical documenation that will guide you on how you can create and publish your free blog on wordpress.
+
+[About](#-About)
+
+[Creating an Account](#Creating-an-Account)
+
+[Getting a Domain](#Getting-a-Domain)
+
+[Naming the Site](#Naming-the-Site)
+
+[Creating a Page](#Creating-a-Page)
+
+[Creating a Menu](#Creating-a-Menu)
+
+[Editing the Page](#Editing-the-Page)
+
+[Uploading the Post](#Uploading-the-Post)
+
+[Launching the Site](#Launching-the-Site)
+
+
 ## About
 Wordpress is the world's most popular website builder and blog building software platform. This documentation will help you in outlining the steps of publishing a free blog on wordpress.
 To know more about the website visit:[Wordpress Website](https://wordpress.com/)
@@ -23,7 +43,7 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 
 
 **_NOTE_**- You have to use an available name and also verify your email address before proceeding.
-## Getting a domain
+## Getting a Domain
 1. After creating account, another page will appear on which you have to enter your website name.
 2. While entering the website name you can choose any keyword that describes your website or any domain name of your preference.
 3. After searching, many suggestions will appear out of which you have to select the one which is free.
@@ -38,7 +58,7 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 
 ![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/cf7bec3e3147fc29bb36c2e3c5893fdff1ca3808/screenshot%205.JPG)
 
-## Naming the site
+## Naming the Site
 1.Click on **Name your Site** on My Site page.
 
 ![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/441ebc82c5340ffa53361a2739a5cf795db617d6/screenshot%206.JPG)
@@ -53,7 +73,7 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 ![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/ce26f59a11fffe69d15343f28561eadadbe43ef3/screenshot%208.JPG)
 
 
-## Creating a page
+## Creating a Page
 1. Click on **pages>Add new** on the sidebar of the dashbaord.
 
 ![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/a811b2948ba43237501fbfe22284af347e6ec66c/Screenshot%209.JPG)
@@ -89,7 +109,7 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 
 ![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/279eeacdbba8b85ce960b8bf633ee5e015b8bfef/Screenshot%2016.JPG)
 
-## Editing the page
+## Editing the Page
 1. Go to the dashboard.
 2. Click on the Meatball Menu (three dots) icon on the right side of the page.
 3. Click on **_EDIT_**.
@@ -129,7 +149,7 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 _Hence, your blog post will be uploaded_
 **NOTE**:- You can also edit or delete the post later.
 
-## Launching the site
+## Launching the Site
 1. After uploading the post, on the left side, will appear a box.
 2. In the box you will get your site address, which can also be copied.
 
