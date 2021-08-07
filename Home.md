@@ -96,6 +96,12 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 
 ![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/e7500e77f650c87a61a7ccbcf666714e3084e1cb/screenshot%2017.JPG)
 
+4. The pages have different blocks, click on any to start editing.
+5. Click on the **Plus sign** to get more options or visit the sidebar.
+
+6. After editing, click on **Update** to save the changes.
+
+
 
 
 
