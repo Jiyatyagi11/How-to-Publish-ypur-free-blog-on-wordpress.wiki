@@ -1,6 +1,6 @@
 # How to Publish your free blog on Wordpress
 This is a technical documenation that will guide you on how you can create and publish your free blog on wordpress.
-## About this Documentation
+## About
 Wordpress is the world's most popular website builder and blog building software platform. This documentation will help you in outlining the steps of publishing a free blog on wordpress.
 To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 ## Creating an Account
@@ -13,4 +13,13 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 4. Choose a **User name**.
 5. Create a **Password**.
 6. After filling all the details click on **_Create your Account_**
+
+![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/dd4e7a759bf82c1a7c19397b1247c91dda62c740/Screenshot%202.JPG)
+
+**_NOTE_**- You have to use an available name and also verify your email address before proceeding.
+## Getting a domain
+1. After creating account, another page will appear on which you have to enter your website name.
+2. While entering the website name you can choose any keyword that describes your website or any domain name of your preference.
+3. After searching, many suggestions will appear out of which you have to select the one which is free.
+
 
