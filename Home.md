@@ -27,12 +27,16 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 
 ![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/fe9297afb1955c90bb0b012603e1af3aceaf2d2e/Screenshot%202.JPG)
 
-4. On the next page, you will see multiple paid plans regarding the website but, you have to choose **_START WITH A FREE WEBSITE_**
+4. On the next page, you will see multiple paid plans regarding the website but, you have to choose **_START WITH A FREE WEBSITE_**.
 
 ![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/4400c337dcba5a5ba5dde1dc92d8166681d26b11/Screenshot%204.JPG)
 
-5. For basic setup, complete the checkpoints listed under **Site Setup**
+5. For basic setup, complete the checkpoints listed under **Site Setup**.
 
+![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/cf7bec3e3147fc29bb36c2e3c5893fdff1ca3808/screenshot%205.JPG)
+
+## Naming the site
+1.Click on **Name your Site** on My Site page.
 
 
 
