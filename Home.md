@@ -16,10 +16,16 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 
 ![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/dd4e7a759bf82c1a7c19397b1247c91dda62c740/Screenshot%202.JPG)
 
+
 **_NOTE_**- You have to use an available name and also verify your email address before proceeding.
 ## Getting a domain
 1. After creating account, another page will appear on which you have to enter your website name.
 2. While entering the website name you can choose any keyword that describes your website or any domain name of your preference.
 3. After searching, many suggestions will appear out of which you have to select the one which is free.
+
+![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/fe9297afb1955c90bb0b012603e1af3aceaf2d2e/Screenshot%202.JPG)
+
+4. On the next page, you will see multiple paid plans regarding the website but, you have to choose **_START WITH A FREE WEBSITE_**
+
 
 
