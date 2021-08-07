@@ -77,7 +77,13 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 
 3. Select Menu location.
 4. After selecting the location, Give a name to your _Menu_.
-5. Click on **_NEXT_**.
+5. Click on **_SAVE MENU_**.
+
+![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/487138d196fbbb3301939d0efccd9bfb721b6b44/Screenshot%2014.JPG)
+
+6. Click on **Add items**, add all the created pages.
+7. Click on **Save changes**.
+
 
 
 
