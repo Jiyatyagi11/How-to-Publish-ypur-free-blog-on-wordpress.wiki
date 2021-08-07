@@ -111,6 +111,12 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 1. Go to the dashboard.
 2. Click on **Post>Add new**.
 
+![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/3e19b8764d775045e58845423ca12a750838ae61/Screenshot%2020.JPG)
+
+3. On the next screen add a title and start typing to get more options.
+4. You will find more options on the sidebar and by clicking on **Plus sign**.
+
+
 
 
 
