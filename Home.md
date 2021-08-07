@@ -55,6 +55,12 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 ## Creating the page
 1. Click on **pages>Add new** on the sidebar of the dashbaord.
 
+![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/a811b2948ba43237501fbfe22284af347e6ec66c/Screenshot%209.JPG)
+
+2. Select a layout of your preference.
+3. If you had rather not use a page, click on **Blank Page** and edit it yourself.
+
+
 
 
 
