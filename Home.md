@@ -116,6 +116,12 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 3. On the next screen add a title and start typing to get more options.
 4. You will find more options on the sidebar and by clicking on **Plus sign**.
 
+![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/a67d27c304def823e52e41be8dc9ac2a0f6f81f0/Screenshot%2021.JPG)
+
+5.Click on **Publish** to get the pre-publish options.
+6. Again click on **Publish** to upload the post.
+ 
+
 
 
 
