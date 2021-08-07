@@ -73,6 +73,12 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 
 2. On the next screen, click on **Create New Menu**.
 
+![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/20129867ff74519dccaa4762f209cb4e4572830e/screenshot%2013.JPG)
+
+3. Select Menu location.
+4. After selecting the location, Give a name to your _Menu_.
+5. Click on **_NEXT_**.
+
 
 
 
