@@ -64,6 +64,12 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 
 4. After editing the page, click on **Publish**.
 
+![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/c002f0cbf27efb28f20ae3455393c847f9f93fe3/screenshot%2011.JPG)
+
+## Creating a Menu
+1. To create a menu, Click on **Appearances>Menus**.
+
+
 
 
 
