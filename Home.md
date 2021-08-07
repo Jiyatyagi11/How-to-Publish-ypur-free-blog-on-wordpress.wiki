@@ -120,6 +120,10 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 
 5.Click on **Publish** to get the pre-publish options.
 6. Again click on **Publish** to upload the post.
+
+![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/f12cf2076b9b36b1b0e52c56592c441fd4cef5d2/screensho%2022.JPG)
+
+
  
 
 
