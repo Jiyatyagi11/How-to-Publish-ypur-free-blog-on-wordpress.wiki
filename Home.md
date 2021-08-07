@@ -52,7 +52,7 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 ![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/ce26f59a11fffe69d15343f28561eadadbe43ef3/screenshot%208.JPG)
 
 
-## Creating the page
+## Creating a page
 1. Click on **pages>Add new** on the sidebar of the dashbaord.
 
 ![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/a811b2948ba43237501fbfe22284af347e6ec66c/Screenshot%209.JPG)
@@ -68,6 +68,13 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 
 ## Creating a Menu
 1. To create a menu, Click on **Appearances>Menus**.
+
+![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/bbba70362df32fbe3b5e6104d50735bb4aa8f18e/Screenshot%2012.JPG)
+
+2. On the next screen, click on **Create New Menu**.
+
+
+
 
 
 
