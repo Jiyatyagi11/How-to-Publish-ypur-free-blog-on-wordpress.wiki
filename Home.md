@@ -60,6 +60,12 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 2. Select a layout of your preference.
 3. If you had rather not use a page, click on **Blank Page** and edit it yourself.
 
+![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/d201ddb3299f6316016c9e2d4a601ba21fa705a7/screenshot%2010.JPG)
+
+4. After editing the page, click on **Publish**.
+
+
+
 
 
 
