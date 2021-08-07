@@ -49,10 +49,12 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 
 4. After naming the site, Click on **Return to My Home**.
 
+![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/ce26f59a11fffe69d15343f28561eadadbe43ef3/screenshot%208.JPG)
 
 
 ## Creating the page
 1. Click on **pages>Add new** on the sidebar of the dashbaord.
+
 
 
 
