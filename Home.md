@@ -103,6 +103,16 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 
 6. After editing, click on **Update** to save the changes.
 
+![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/97fef6953fc31d92008c61340d34d0639f51be25/screenshot%2019.JPG)
+
+7. Your page will be updated.
+
+## Uploading a Post
+1. Go to the dashboard.
+2. Click on **Post>Add new**.
+
+
+
 
 
 
