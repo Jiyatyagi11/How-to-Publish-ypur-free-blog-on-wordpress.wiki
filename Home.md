@@ -119,9 +119,21 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 ![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/a67d27c304def823e52e41be8dc9ac2a0f6f81f0/Screenshot%2021.JPG)
 
 5.Click on **Publish** to get the pre-publish options.
-6. Again click on **Publish** to upload the post.
+
+6.Again click on **Publish** to upload the post.
 
 ![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/f12cf2076b9b36b1b0e52c56592c441fd4cef5d2/screensho%2022.JPG)
+
+![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/f12cf2076b9b36b1b0e52c56592c441fd4cef5d2/screenshot%2023.JPG)
+
+_Hence, your blog post will be uploaded_
+**NOTE**:- You can also edit or delete the post later.
+
+## Launching the site
+1. After uploading the post, on the left side, will appear a box.
+2. In the box you will get your site address, which you can also be copied.
+  
+
 
 
  
