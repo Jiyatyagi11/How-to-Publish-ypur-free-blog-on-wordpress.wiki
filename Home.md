@@ -6,3 +6,11 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 ## Creating an Account
 1. To create an account , Visit:-[wordpress website](https://wordpress.com/)
 2. Click on **START YOUR WEBSITE**
+
+![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/25d55d0f3517a486ef19f14958c6081df362afbf/screenshot%201.JPG)
+
+3. Enter your **Email address**.
+4. Choose a **User name**.
+5. Create a **Password**.
+6. After filling all the details click on **_Create your Account_**
+
