@@ -87,6 +87,13 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 
 ![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/6881026e451bd977bc9481e6867553882255474a/screenshot%2015.JPG)
 
+![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/279eeacdbba8b85ce960b8bf633ee5e015b8bfef/Screenshot%2016.JPG)
+
+## Editing the page
+1. Go to the dashboard.
+2. Click on the Meatball Menu (three dots) icon on the right side of the page.
+3. Click on **_EDIT_**.
+
 
 
 
