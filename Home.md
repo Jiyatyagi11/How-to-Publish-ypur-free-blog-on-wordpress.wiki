@@ -18,6 +18,7 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 
 
 
+
 7. You will be redirected to your new site's dashboard
 
 
@@ -83,6 +84,9 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 
 6. Click on **Add items**, add all the created pages.
 7. Click on **Save changes**.
+
+![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/6881026e451bd977bc9481e6867553882255474a/screenshot%2015.JPG)
+
 
 
 
