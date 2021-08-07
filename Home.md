@@ -94,6 +94,9 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 2. Click on the Meatball Menu (three dots) icon on the right side of the page.
 3. Click on **_EDIT_**.
 
+![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/e7500e77f650c87a61a7ccbcf666714e3084e1cb/screenshot%2017.JPG)
+
+
 
 
 
