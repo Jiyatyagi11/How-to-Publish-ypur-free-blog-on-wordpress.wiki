@@ -15,7 +15,7 @@ This is a technical documenation that will guide you on how you can create and p
 
 [Editing the Page](#Editing-the-Page)
 
-[Uploading the Post](#Uploading-the-Post)
+[Uploading a Post](#Uploading-a-Post)
 
 [Launching the Site](#Launching-the-Site)
 
