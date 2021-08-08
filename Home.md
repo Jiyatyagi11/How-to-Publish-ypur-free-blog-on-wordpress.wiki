@@ -147,6 +147,7 @@ To know more about the website visit:[Wordpress Website](https://wordpress.com/)
 ![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/f12cf2076b9b36b1b0e52c56592c441fd4cef5d2/screenshot%2023.JPG)
 
 _Hence, your blog post will be uploaded_
+
 **NOTE**:- You can also edit or delete the post later.
 
 ## Launching the Site
@@ -155,6 +156,7 @@ _Hence, your blog post will be uploaded_
 
 ![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/ec444f8def771c8834f2c11c53dba4cb2c1f31d0/screenshot%2024.JPG)
 3. After the post is uploaded, it will take you back to your post where your site is ready to be launched.
+
 4. Click on launch website, hence your site will be officially launched.
 
 ![](https://github.com/Jiyatyagi11/How-to-Publish-ypur-free-blog-on-wordpress/blob/cb02b7b4f226eb14357f127c653bd0bb8012e05b/screenshot%2025.JPG)
