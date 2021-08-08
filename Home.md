@@ -1,7 +1,7 @@
 # How to Publish your free blog on Wordpress
 This is a technical documenation that will guide you on how you can create and publish your free blog on wordpress.
 
-[About](#-About)
+[About](#About)
 
 [Creating an Account](#Creating-an-Account)
 
